@@ -1,5 +1,7 @@
 # 🚀 Git Branch Practice
 
+This is my first Git project 
+
 ![Git](https://img.shields.io/badge/Git-Version%20Control-orange?logo=git)
 ![GitHub](https://img.shields.io/badge/GitHub-Repository-black?logo=github)
 ![Status](https://img.shields.io/badge/Status-Learning-success)
@@ -115,7 +117,18 @@ git push origin main
 - Merge Conflict Understanding
 - Command-Line Operations
 
+## 👨‍💻 Author
 
+**SEELAM ANIL REDDY**
+
+🎓 B.Tech Computer Science and Engineering
+
+- GitHub: [anilreddy-043](https://github.com/anilreddy-043)
+- LinkedIn: [Anil Reddy Seelam](https://www.linkedin.com/in/anil-reddy-seelam/)
+
+## ⭐ Conclusion
+
+This project helped me understand the fundamentals of Git and GitHub, especially branch creation, switching, merging, and version control.
 
 I will continue practicing Git commands and improving my development workflow.
 
