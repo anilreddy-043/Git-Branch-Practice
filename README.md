@@ -106,6 +106,15 @@ Push changes to GitHub:
 git push origin main
 ```
 
+## 📈 Skills Developed
+
+- Version Control
+- Git Branch Management
+- GitHub Repository Management
+- Code Collaboration
+- Merge Conflict Understanding
+- Command-Line Operations
+
 
 
 I will continue practicing Git commands and improving my development workflow.
